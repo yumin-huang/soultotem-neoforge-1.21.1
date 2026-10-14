@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GTP",
+    "RCF",
+    "SBN"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glow_ink_sac"
+    },
+    "T": {
+      "item": "minecraft:turtle_helmet"
+    },
+    "P": {
+      "item": "minecraft:sea_pickle"
+    },
+    "R": {
+      "item": "minecraft:trident"
+    },
+    "C": {
+      "item": "minecraft:conduit"
+    },
+    "F": {
+      "item": "minecraft:pufferfish"
+    },
+    "S": {
+      "item": "minecraft:sea_lantern"
+    },
+    "B": {
+      "item": "minecraft:prismarine_bricks"
+    },
+    "N": {
+      "item": "minecraft:sponge"
+    }
+  },
+  "result": {
+    "id": "soultotem:ocean_essence",
+    "count": 1
+  }
+}

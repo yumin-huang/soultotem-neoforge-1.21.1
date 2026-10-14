@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABC",
+    "DEF",
+    "GHI"
+  ],
+  "key": {
+    "A": {
+      "item": "irons_spellbooks:mithril_weave"
+    },
+    "B": {
+      "item": "irons_spellbooks:legendary_ink"
+    },
+    "C": {
+      "item": "irons_spellbooks:divine_soulshard"
+    },
+    "D": {
+      "item": "irons_spellbooks:chronicle"
+    },
+    "E": {
+      "item": "irons_spellbooks:energized_core"
+    },
+    "F": {
+      "item": "irons_spellbooks:ruined_book"
+    },
+    "G": {
+      "item": "irons_spellbooks:pyrium_ingot"
+    },
+    "H": {
+      "item": "irons_spellbooks:cinderous_soulcaller"
+    },
+    "I": {
+      "item": "irons_spellbooks:dragonskin"
+    }
+  },
+  "result": {
+    "id": "soultotem:arcane_essence",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "soultotem:eternal_soul_totem"
+    },
+    "title": {
+      "translate": "advancement.soultotem.eternal_soul.title"
+    },
+    "description": {
+      "translate": "advancement.soultotem.eternal_soul.description"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "eternal_totem_activated": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "eternal_totem_activated"
+    ]
+  ]
+}

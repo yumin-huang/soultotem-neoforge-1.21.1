@@ -1,0 +1,8 @@
+{
+  "size": 1,
+  "order": 210,
+  "icon": "soultotem:slot/empty_soul_totem_slot",
+  "validators": [
+    "curios:tag"
+  ]
+}

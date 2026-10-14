@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "OTO",
+    "MEA",
+    "ONO"
+  ],
+  "key": {
+    "O": {
+      "item": "zoltraak_cinematic:horn_of_corruption"
+    },
+    "T": {
+      "item": "soultotem:overworld_essence"
+    },
+    "E": {
+      "item": "soultotem:end_essence"
+    },
+    "N": {
+      "item": "soultotem:nether_essence"
+    },
+    "M": {
+      "item": "soultotem:ocean_essence"
+    },
+    "A": {
+      "item": "soultotem:arcane_essence"
+    }
+  },
+  "result": {
+    "id": "soultotem:eternal_soul_totem",
+    "count": 1
+  }
+}

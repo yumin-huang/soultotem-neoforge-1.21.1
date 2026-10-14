@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SDE",
+    "HGA",
+    "CBP"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:end_stone"
+    },
+    "D": {
+      "item": "minecraft:dragon_head"
+    },
+    "E": {
+      "item": "minecraft:elytra"
+    },
+    "H": {
+      "item": "minecraft:shulker_shell"
+    },
+    "G": {
+      "item": "minecraft:dragon_egg"
+    },
+    "A": {
+      "item": "allthemodium:unobtainium_ingot"
+    },
+    "C": {
+      "item": "minecraft:chorus_fruit"
+    },
+    "B": {
+      "item": "minecraft:dragon_breath"
+    },
+    "P": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "id": "soultotem:end_essence",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    }
+  ]
+}
