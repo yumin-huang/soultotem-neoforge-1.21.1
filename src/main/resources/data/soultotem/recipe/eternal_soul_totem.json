@@ -29,5 +29,11 @@
   "result": {
     "id": "soultotem:eternal_soul_totem",
     "count": 1
-  }
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "zoltraak_cinematic"
+    }
+  ]
 }
