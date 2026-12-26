@@ -18,10 +18,10 @@ The mod starts with only NeoForge, but almost every recipe uses items from other
 
 | Mod | Version | Needed for |
 |---|---|---|
-| [Iron's Spells 'n Spellbooks](https://modrinth.com/mod/irons-spells-n-spellbooks) | 3.16.3 | Soul Totem, Arcane Essence, three of the default trial requirements |
-| [AllTheModium](https://modrinth.com/mod/allthemodium) | 3.0.1 | Soul Totem, Overworld Essence, Nether Essence, End Essence |
+| [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) | 3.16.3 | Soul Totem, Arcane Essence, three of the default trial requirements |
+| [Allthemodium](https://www.curseforge.com/minecraft/mc-mods/allthemodium) | 3.0.1 | Soul Totem, Overworld Essence, Nether Essence, End Essence |
 | [Zoltraak: Cinematic Edition](https://www.curseforge.com/minecraft/mc-mods/frieren-flight-irons-spells) | 1.0.2 | Eternal Soul Totem, one of the default trial requirements |
-| [Curios](https://modrinth.com/mod/curios) | 9.5.1 | A slot for the totems, and keeping the items in Curios slots |
+| [Curios API](https://www.curseforge.com/minecraft/mc-mods/curios) | 9.5.1 | A slot for the totems, and keeping the items in Curios slots |
 
 These mods have their own dependencies, which also need to be installed. Iron's Spells 'n Spellbooks already requires Curios. On CurseForge, Zoltraak: Cinematic Edition is listed as Frieren Flight - Iron's Spells.
 
@@ -58,17 +58,63 @@ Requirements for creatures from mods that are not installed are skipped. The dis
 
 ## Recipes
 
-All recipes are shaped. Each cell below is one row of the crafting table, from left to right. In older versions of Zoltraak: Cinematic Edition, the Horn of Corruption is called Saint Quartz of Corruption.
+Each table shows the crafting table as it is, and every item must be in the position shown. In older versions of Zoltraak: Cinematic Edition, the Horn of Corruption is called Saint Quartz of Corruption.
 
-| Result | Top row | Middle row | Bottom row |
-|---|---|---|---|
-| Soul Totem | Allthemodium Ingot, Netherite Ingot, Allthemodium Ingot | Nether Star, Echo Shard, Nether Star | Allthemodium Ingot, Ancient Knowledge Fragment, Allthemodium Ingot |
-| Eternal Soul Totem | Horn of Corruption, Overworld Essence, Horn of Corruption | Ocean Essence, End Essence, Arcane Essence | Horn of Corruption, Nether Essence, Horn of Corruption |
-| Overworld Essence | Creeper Head, Skeleton Skull, Zombie Head | Breeze Rod, Heavy Core, Allthemodium Ingot | Enchanted Golden Apple, Block of Emerald, Bottle o' Enchanting |
-| Nether Essence | Crying Obsidian, Ghast Tear, Glowstone Dust | Netherite Ingot, Nether Star, Vibranium Ingot | Nether Wart, Blaze Rod, Magma Cream |
-| End Essence | End Stone, Dragon Head, Elytra | Shulker Shell, Dragon Egg, Unobtainium Ingot | Chorus Fruit, Dragon's Breath, Ender Pearl |
-| Ocean Essence | Glow Ink Sac, Turtle Shell, Sea Pickle | Trident, Conduit, Pufferfish | Sea Lantern, Prismarine Bricks, Sponge |
-| Arcane Essence | Mithril Weave, Legendary Ink, Divine Soulshard | The Chronicle, Energized Core, Ruined Book | Pyrium Ingot, Cinderous Soulcaller, Dragonskin |
+### Soul Totem
+
+| Left | Middle | Right |
+|:---:|:---:|:---:|
+| Allthemodium Ingot | Netherite Ingot | Allthemodium Ingot |
+| Nether Star | Echo Shard | Nether Star |
+| Allthemodium Ingot | Ancient Knowledge Fragment | Allthemodium Ingot |
+
+### Eternal Soul Totem
+
+| Left | Middle | Right |
+|:---:|:---:|:---:|
+| Horn of Corruption | Overworld Essence | Horn of Corruption |
+| Ocean Essence | End Essence | Arcane Essence |
+| Horn of Corruption | Nether Essence | Horn of Corruption |
+
+### Overworld Essence
+
+| Left | Middle | Right |
+|:---:|:---:|:---:|
+| Creeper Head | Skeleton Skull | Zombie Head |
+| Breeze Rod | Heavy Core | Allthemodium Ingot |
+| Enchanted Golden Apple | Block of Emerald | Bottle o' Enchanting |
+
+### Nether Essence
+
+| Left | Middle | Right |
+|:---:|:---:|:---:|
+| Crying Obsidian | Ghast Tear | Glowstone Dust |
+| Netherite Ingot | Nether Star | Vibranium Ingot |
+| Nether Wart | Blaze Rod | Magma Cream |
+
+### End Essence
+
+| Left | Middle | Right |
+|:---:|:---:|:---:|
+| End Stone | Dragon Head | Elytra |
+| Shulker Shell | Dragon Egg | Unobtainium Ingot |
+| Chorus Fruit | Dragon's Breath | Ender Pearl |
+
+### Ocean Essence
+
+| Left | Middle | Right |
+|:---:|:---:|:---:|
+| Glow Ink Sac | Turtle Shell | Sea Pickle |
+| Trident | Conduit | Pufferfish |
+| Sea Lantern | Prismarine Bricks | Sponge |
+
+### Arcane Essence
+
+| Left | Middle | Right |
+|:---:|:---:|:---:|
+| Mithril Weave | Legendary Ink | Divine Soulshard |
+| The Chronicle | Energized Core | Ruined Book |
+| Pyrium Ingot | Cinderous Soulcaller | Dragonskin |
 
 ## Configuration
 
