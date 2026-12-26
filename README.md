@@ -20,7 +20,7 @@ The mod starts with only NeoForge, but almost every recipe uses items from other
 |---|---|---|
 | [Iron's Spells 'n Spellbooks](https://modrinth.com/mod/irons-spells-n-spellbooks) | 3.16.3 | Soul Totem, Arcane Essence, three of the default audit requirements |
 | [Allthemodium](https://github.com/AllTheMods/allthemodium) | 3.0.1 | Soul Totem, Overworld Essence, Nether Essence, End Essence |
-| Zoltraak: Cinematic Edition | 1.0.2 | Eternal Soul Totem |
+| Zoltraak: Cinematic Edition | 1.0.2 | Eternal Soul Totem, one of the default audit requirements |
 | [Curios](https://modrinth.com/mod/curios) | 9.5.1 | A slot for the totems, and keeping the items in Curios slots |
 
 These mods have their own dependencies, which also need to be installed. Iron's Spells 'n Spellbooks already requires Curios.
@@ -45,10 +45,11 @@ The audit reads the player's own statistics. By default, all of these are requir
 
 | Requirement | Amount |
 |---|---|
+| Qual, Elder Sage of Corruption | 1 |
 | Ender Dragon | 1 |
 | Wither | 1 |
 | The Dead King | 1 |
-| Ancient Knight | 1 |
+| Echo of Tyros, First Flamebearer | 1 |
 | Necromancer, Archevoker, Cryomancer, Pyromancer or Priest | 3 in total |
 | Zombie, Skeleton, Creeper and Spider | 100 each |
 | Distance travelled | 50,000 blocks |
