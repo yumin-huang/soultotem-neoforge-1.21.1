@@ -147,6 +147,10 @@ Each totem also has its own section:
 
 In `kill_requirements`, `|` adds several creatures together, `#` uses an entity tag, and `modid:*` means every creature from one mod.
 
+## Changelog
+
+What changed in each version is listed in [CHANGELOG.md](CHANGELOG.md).
+
 ## For developers
 
 Only needed if you want to change the code. To play, use the download above.

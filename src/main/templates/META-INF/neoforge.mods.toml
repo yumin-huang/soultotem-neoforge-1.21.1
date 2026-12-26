@@ -9,7 +9,7 @@ license="All Rights Reserved"
 
 [[mods]] #mandatory
 modId="soultotem" #mandatory
-version="1.0.1" #mandatory
+version="${mod_version}" #mandatory
 displayName="Soul Totem" #mandatory
 #displayURL="https://example.invalid/" #optional
 #logoFile="soultotem.png" #optional
