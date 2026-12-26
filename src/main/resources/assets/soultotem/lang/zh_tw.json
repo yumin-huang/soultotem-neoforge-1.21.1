@@ -1,5 +1,5 @@
 {
-  "item.soultotem.nether_essence": "下界精華",
+  "item.soultotem.nether_essence": "地獄精華",
   "item.soultotem.end_essence": "終界精華",
   "item.soultotem.arcane_essence": "奧術精華",
   "item.soultotem.ocean_essence": "海洋精華",
@@ -29,7 +29,7 @@
   "soultotem.configuration.general.respect_keep_inventory": "遵守 keepInventory 遊戲規則",
   "soultotem.configuration.general.eternal_first": "優先檢查不朽圖騰",
   "soultotem.configuration.general.search_locations": "搜尋圖騰的位置",
-  "soultotem.configuration.general.curios_slots": "檢查的 Curios 槽位",
+  "soultotem.configuration.general.curios_slots": "檢查的 Curios 欄位",
   "soultotem.configuration.general.keep_curios": "一併保留 Curios 飾品",
   "soultotem.configuration.general.dimension_blacklist": "維度黑名單",
   "soultotem.configuration.general.damage_type_blacklist": "傷害類型黑名單",
