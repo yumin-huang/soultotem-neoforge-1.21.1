@@ -7,7 +7,7 @@ For Minecraft 1.21.1 and NeoForge 21.1.
 | | Soul Totem | Eternal Soul Totem |
 |---|---|---|
 | Uses | One, then it is gone | Unlimited |
-| Requirement | None | Must pass the soul audit |
+| Requirement | None | Must pass the soul trial |
 | Experience lost | None | 20% |
 
 Both keep the whole inventory, armor and offhand, and also Curios items when Curios is installed. Everything returns after respawning. All of these rules can be changed in the config file.
@@ -18,9 +18,9 @@ The mod starts with only NeoForge, but almost every recipe uses items from other
 
 | Mod | Version | Needed for |
 |---|---|---|
-| [Iron's Spells 'n Spellbooks](https://modrinth.com/mod/irons-spells-n-spellbooks) | 3.16.3 | Soul Totem, Arcane Essence, three of the default audit requirements |
+| [Iron's Spells 'n Spellbooks](https://modrinth.com/mod/irons-spells-n-spellbooks) | 3.16.3 | Soul Totem, Arcane Essence, three of the default trial requirements |
 | [AllTheModium](https://modrinth.com/mod/allthemodium) | 3.0.1 | Soul Totem, Overworld Essence, Nether Essence, End Essence |
-| [Zoltraak: Cinematic Edition](https://www.curseforge.com/minecraft/mc-mods/frieren-flight-irons-spells) | 1.0.2 | Eternal Soul Totem, one of the default audit requirements |
+| [Zoltraak: Cinematic Edition](https://www.curseforge.com/minecraft/mc-mods/frieren-flight-irons-spells) | 1.0.2 | Eternal Soul Totem, one of the default trial requirements |
 | [Curios](https://modrinth.com/mod/curios) | 9.5.1 | A slot for the totems, and keeping the items in Curios slots |
 
 These mods have their own dependencies, which also need to be installed. Iron's Spells 'n Spellbooks already requires Curios. On CurseForge, Zoltraak: Cinematic Edition is listed as Frieren Flight - Iron's Spells.
@@ -34,14 +34,14 @@ These mods have their own dependencies, which also need to be installed. Iron's 
 ## How the totems work
 
 - A totem works from either hand, the inventory, or the Soul Totem or charm slot of Curios.
-- When both are carried, the Eternal Soul Totem is checked first. If the audit fails, the Soul Totem is used instead.
-- When the audit fails, the player is told which requirements are missing and the current progress.
+- When both are carried, the Eternal Soul Totem is checked first. If the trial is failed, the Soul Totem is used instead.
+- When the trial is failed, the player is told which requirements are missing and the current progress.
 - When the `keepInventory` game rule is on, no totem is used.
 - A dropped Eternal Soul Totem cannot be destroyed, never disappears, and is brought back if it falls into the void.
 
-## Soul audit
+## Soul trial
 
-The audit reads the player's own statistics. By default, all of these are required:
+The trial reads the player's own statistics. By default, all of these are required:
 
 | Requirement | Amount |
 |---|---|

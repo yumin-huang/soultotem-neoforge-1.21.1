@@ -20,7 +20,7 @@ description='''
 Soul Totem / 保魂圖騰
 
 Two tiers of totems that keep your inventory, equipment and Curios items when you die:
-a consumable Soul Totem, and a permanent Eternal Soul Totem that requires passing a statistics-based soul audit.
+a consumable Soul Totem, and a permanent Eternal Soul Totem that requires passing a statistics-based soul trial.
 Everything (XP loss percentage, kill requirements, travel distance, search locations, ...) is configurable.
 '''
 
